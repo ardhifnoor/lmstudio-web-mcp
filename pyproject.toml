@@ -1,0 +1,11 @@
+[project]
+name = "lmstudio-web-mcp"
+version = "0.1.0"
+description = "Lightweight local MCP server giving LM Studio models web search + page fetching"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.4.0",
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "ddgs>=6.0",
+]
