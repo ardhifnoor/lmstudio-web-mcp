@@ -20,7 +20,7 @@ with **no API keys**.
 ## Setup
 
 ```bash
-git clone https://github.com/USERNAME/lmstudio-web-mcp.git
+git clone https://github.com/ardhifnoor/lmstudio-web-mcp.git
 cd lmstudio-web-mcp
 uv sync
 ```
